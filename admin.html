@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Pannello privato · Anime Bio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="topbar"><div><p class="eyebrow">AREA RISERVATA</p><h1>Anime Bio <span>Studio</span></h1></div><a href="./" target="_blank" rel="noopener">Apri il sito ↗</a></header>
+    <section id="login-card" class="panel login-panel">
+      <h2>Accedi al pannello</h2><p>Solo il tuo account autorizzato può modificare il sito.</p>
+      <form id="login-form"><label>Email<input id="email" type="email" required autocomplete="username"></label><label>Password<input id="password" type="password" required autocomplete="current-password"></label><button type="submit">Accedi</button></form>
+      <p id="login-message" class="message" aria-live="polite"></p>
+    </section>
+    <section id="editor" hidden>
+      <div class="toolbar"><p id="signed-in"></p><div><button id="reload" class="secondary">Ricarica</button><button id="logout" class="secondary">Esci</button></div></div>
+      <div class="columns">
+        <section class="panel">
+          <h2>Identità del sito</h2>
+          <label>Titolo<input id="site-title"></label>
+          <label>Descrizione<textarea id="site-description" rows="2"></textarea></label>
+          <label>Testo introduttivo<input id="eyebrow"></label>
+          <label>Titolo della sezione link<input id="links-heading"></label>
+          <label>Titolo del quiz<input id="quiz-heading"></label>
+        </section>
+        <section class="panel">
+          <h2>Colori</h2><div class="color-grid">
+            <label>Sfondo<input id="color-background" type="color"></label>
+            <label>Pannelli<input id="color-panel" type="color"></label>
+            <label>Testo<input id="color-text" type="color"></label>
+            <label>Testo secondario<input id="color-muted" type="color"></label>
+            <label>Accento<input id="color-accent" type="color"></label>
+            <label>Accento 2<input id="color-accent2" type="color"></label>
+          </div>
+          <h2>Tipografia</h2>
+          <label>Font titoli<select id="font-heading"><option>Space Grotesk</option><option>DM Sans</option><option>Poppins</option><option>Nunito</option><option>Orbitron</option><option>Playfair Display</option><option>Montserrat</option></select></label>
+          <label>Font testo<select id="font-body"><option>DM Sans</option><option>Space Grotesk</option><option>Poppins</option><option>Nunito</option><option>Roboto</option><option>Montserrat</option></select></label>
+        </section>
+        <section class="panel">
+          <h2>Immagini</h2>
+          <p class="hint">Puoi incollare un URL pubblico oppure caricare un file su Supabase Storage.</p>
+          <label>Immagine profilo<input id="image-profile" placeholder="https://..."></label><label>Carica profilo<input type="file" id="upload-profile" accept="image/*"></label>
+          <label>Immagine quiz<input id="image-quiz" placeholder="https://..."></label><label>Carica immagine quiz<input type="file" id="upload-quiz" accept="image/*"></label>
+          <label>Immagine risultato predefinita<input id="image-result" placeholder="https://..."></label><label>Carica immagine risultato<input type="file" id="upload-result" accept="image/*"></label>
+        </section>
+        <section class="panel">
+          <h2>Link social</h2><p class="hint">Un link per riga: Nome | URL | attivo (sì/no). Esempio: Instagram | https://instagram.com/tuoprofilo | sì</p>
+          <textarea id="links-editor" rows="9"></textarea>
+        </section>
+        <section class="panel wide">
+          <h2>Quiz e anime consigliati</h2>
+          <p class="hint">Questa sezione conserva tutte le domande, le risposte e i punteggi. Puoi modificarli in formato JSON. Se non conosci il formato, lascia questa parte invariata: possiamo personalizzarla insieme.</p>
+          <label>Domande del quiz (JSON)<textarea id="questions-editor" rows="14" class="code"></textarea></label>
+          <label>Anime e risultati (JSON)<textarea id="anime-editor" rows="14" class="code"></textarea></label>
+        </section>
+      </div>
+      <div class="savebar"><p id="save-message" class="message" aria-live="polite"></p><button id="save">Salva le modifiche</button></div>
+    </section>
+    <footer>Il pannello è privato. Non condividere le credenziali e non inserire chiavi segrete nel codice.</footer>
+  </main>
+  <script type="module" src="admin.js"></script>
+</body></html>

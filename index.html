@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Scopri quale anime guardare in base alla tua personalità.">
+  <title>La tua personalità per un anime da guardare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="profile">
+      <div class="avatar" aria-hidden="true"><span>✦</span></div>
+      <p class="eyebrow">IL TUO ANGOLO ANIME</p>
+      <h1 id="site-title">La tua personalità<br><span>per un anime da guardare</span></h1>
+      <p class="intro" id="site-description">Un piccolo viaggio nella tua personalità. Alla fine, un anime potrebbe aspettarti.</p>
+    </header>
+
+    <section class="links-section" aria-label="Link social">
+      <p class="section-kicker">TROVAMI ANCHE QUI</p>
+      <div id="social-links" class="social-links"></div>
+    </section>
+
+    <section class="quiz-card" id="quiz-card">
+      <div class="quiz-orbit" aria-hidden="true">✧</div>
+      <p class="section-kicker">IL TEST</p>
+      <h2>Che anime fa per te?</h2>
+      <p class="quiz-copy">Rispondi a poche domande e lascia che sia la tua personalità a scegliere la prossima storia da amare.</p>
+      <div class="quiz-meta"><span>◷ 2 minuti</span><span>✦ 7 domande</span><span>♡ Solo per divertimento</span></div>
+      <button class="primary-button" id="start-quiz">Scopri il tuo anime <span>↗</span></button>
+    </section>
+
+    <section class="quiz-panel hidden" id="quiz-panel" aria-live="polite">
+      <div class="quiz-topline"><span id="question-count">DOMANDA 1 / 7</span><button class="text-button" id="quit-quiz">Esci ×</button></div>
+      <div class="progress"><span id="progress-fill"></span></div>
+      <p class="section-kicker">SEGUI L'ISTINTO</p>
+      <h2 id="question-title"></h2>
+      <div id="answers" class="answers"></div>
+      <button class="primary-button next-button" id="next-question" disabled>Continua <span>→</span></button>
+    </section>
+
+    <section class="result-panel hidden" id="result-panel" aria-live="polite">
+      <p class="section-kicker">IL TUO PROSSIMO VIAGGIO INIZIA QUI</p>
+      <div class="result-art" id="result-art"><span>✦</span></div>
+      <p class="result-label">IL TUO ANIME CONSIGLIATO</p>
+      <h2 id="result-title"></h2>
+      <p class="result-genre" id="result-genre"></p>
+      <p class="result-description" id="result-description"></p>
+      <p class="result-reason" id="result-reason"></p>
+      <div class="result-actions">
+        <a class="primary-button result-link" id="more-info" href="#" target="_blank" rel="noopener">Scopri di più <span>↗</span></a>
+        <button class="secondary-button" id="retry-quiz">Rifai il test ↻</button>
+      </div>
+      <p class="disclaimer">Consiglio generato per divertimento: lasciati sorprendere, senza spoiler.</p>
+    </section>
+
+    <footer><span>MADE WITH <b>♡</b> FOR ANIME LOVERS</span><span id="footer-note">© <span id="year"></span></span></footer>
+  </main>
+  <script src="config.js"></script>
+  <script type="module" src="public-loader.js"></script>
+</body>
+</html>
